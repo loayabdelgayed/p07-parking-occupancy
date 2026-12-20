@@ -1,0 +1,17 @@
+{
+  "image": "data/real/car_park.jpg",
+  "width": 1600,
+  "height": 900,
+  "description": "Nine marked bays in one row of a seafront car park, traced by hand on the still. Corners are in pixels of the 1600x900 image; the row is projective (bays get taller towards the camera), so each bay is a quad rather than a rectangle.",
+  "bays": [
+    {"name": "B1", "quad": [[590, 288], [806, 288], [806, 333], [590, 333]], "occupied": true},
+    {"name": "B2", "quad": [[590, 333], [806, 333], [806, 382], [590, 382]], "occupied": true},
+    {"name": "B3", "quad": [[590, 382], [806, 382], [806, 434], [590, 434]], "occupied": true},
+    {"name": "B4", "quad": [[590, 434], [806, 434], [806, 491], [590, 491]], "occupied": true},
+    {"name": "B5", "quad": [[590, 491], [806, 491], [806, 552], [590, 552]], "occupied": true},
+    {"name": "B6", "quad": [[590, 552], [806, 552], [806, 618], [590, 618]], "occupied": false},
+    {"name": "B7", "quad": [[590, 618], [806, 618], [806, 690], [590, 690]], "occupied": false},
+    {"name": "B8", "quad": [[590, 690], [806, 690], [806, 767], [590, 767]], "occupied": true},
+    {"name": "B9", "quad": [[590, 767], [806, 767], [806, 850], [590, 850]], "occupied": true}
+  ]
+}
